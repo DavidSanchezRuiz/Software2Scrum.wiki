@@ -15,6 +15,7 @@ contraseña: r1xqeyt8y8
 
 Base de datos:
 Nombre: adminDB
+
 contraseña: r1xqeyt8y8
 
 
